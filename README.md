@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.0.1 on 2026-11-22.
+Extracted from Azure Portal version 18.462.0.1 on 2026-11-29.
 
 [View icons](https://wshamroukh.github.io/azure-icons/)
 
