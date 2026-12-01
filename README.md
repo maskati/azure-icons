@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.0.1 on 2026-11-30.
+Extracted from Azure Portal version 18.462.1.1 on 2026-12-01.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -760,6 +760,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Managed Ops Efficiency](svg/Microsoft_Azure_ManagedOps_Efficiency/ManagedOpsEfficiency.svg) | Providers.Test/ statefulIbizaEngines |
 | [Managed Identity](svg/Microsoft_Azure_ManagedServiceIdentity/UserAssignedIdentity.svg) | Microsoft.ManagedIdentity/ userAssignedIdentities |
 | [kubernetes 1 - Azure Arc](svg/Microsoft_Azure_ManagedStorageClass/ConnectedClusterWithStorageClassPlus.svg) | microsoft.kubernetes/ connectedClusters |
+| [Professional Service](svg/Microsoft_Azure_Marketplace/ProfessionalService.svg) | Microsoft.ProfessionalService/ resources |
 | [SaaS](svg/Microsoft_Azure_Marketplace/SaasSubscriptionLevel.svg) | Microsoft.SaaS/ resources |
 | [Software as a Service (classic)](svg/Microsoft_Azure_Marketplace/SaasClassic.svg) | Microsoft.SaaS/ applications |
 | [SaaS (classic)](svg/Microsoft_Azure_Marketplace/Saas.svg) | Microsoft.SaaS/ saasresources |
@@ -1289,7 +1290,9 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Oracle Exascale VM Cluster](svg/Oracle_Databases_At_Azure/oracle_exascale_vmcluster.svg) | Oracle.Database/ exadbVmClusters |
 | [Oracle Exascale DB Storage Vault](svg/Oracle_Databases_At_Azure/oracle_exascale_storage_vaults.svg) | oracle.database/ exascaledbstoragevaults |
 | [Oracle Exadata VM Cluster](svg/Oracle_Databases_At_Azure/oracle_exadata_vmcluster.svg) | oracle.database/ cloudvmclusters |
+| [Pluggable Database](svg/Oracle_Databases_At_Azure/oracle_pluggable_database.svg) | Oracle.Database/ cloudVmClusters/ databases/ pluggableDatabases |
 | [Oracle Exadata Infrastructure](svg/Oracle_Databases_At_Azure/oracle_exadata_infrastructure.svg) | oracle.database/ cloudexadatainfrastructures |
+| [Database](svg/Oracle_Databases_At_Azure/oracle_container_database.svg) | Oracle.Database/ cloudVmClusters/ databases |
 | [OracleSubscription](svg/Oracle_Databases_At_Azure/oracleSubscription.svg) | Oracle.Database/ oracleSubscriptions |
 | [Base Database](svg/Oracle_Databases_At_Azure/oracle_basedb.svg) | oracle.database/ dbsystems |
 | [Autonomous AI Database](svg/Oracle_Databases_At_Azure/oracle_adbs.svg) | oracle.database/ autonomousdatabases |
