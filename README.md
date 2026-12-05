@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.0.1 on 2026-12-04.
+Extracted from Azure Portal version 18.462.1.1 on 2026-12-05.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -245,6 +245,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Analysis Services](svg/Microsoft_Azure_AnalysisServices/AnalysisServices.svg) | Microsoft.AnalysisServices/ servers |
 | [Fabric Capacity](svg/Microsoft_Azure_Analytics/REDIDCILDCBJNGCP.svg) | Microsoft.Fabric/ capacities |
 | [Verifier Workspace](svg/Microsoft_Azure_ANMVerifier/verifierWorkspace.svg) | Microsoft.Network/ networkManagers/ verifierWorkspaces |
+| [API](svg/Microsoft_Azure_ApiManagement/Api.svg) | Microsoft.ApiManagement/ service/ apis |
 | [Workspace](svg/Microsoft_Azure_ApiManagement/WorkspaceCatalog.svg) | Microsoft.ApiCenter/ services/ workspaces |
 | [API Management service](svg/Microsoft_Azure_ApiManagement/Service.svg) | Microsoft.ApiManagement/ service |
 | [Gateway](svg/Microsoft_Azure_ApiManagement/Gateway.svg) | Microsoft.ApiManagement/ gateways |
@@ -943,7 +944,9 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Adaptive Shield](svg/Microsoft_Azure_NeuroShield/AdaptiveShield.svg) | Microsoft.NetworkSecurity/ neuroShields |
 | [Notification Hub](svg/Microsoft_Azure_NotificationHubs/NotificationHub.svg) | Microsoft.NotificationHubs/ namespaces/ notificationHubs |
 | [Notification Hub Namespace](svg/Microsoft_Azure_NotificationHubs/Namespace.svg) | Microsoft.NotificationHubs/ namespaces |
+| [Azure Managed Valkey](svg/Microsoft_Azure_Odyssey/PortalOdyssey.svg) | Microsoft.Cache/ valkey |
 | [My Resource](svg/Microsoft_Azure_OneHome/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
+| [Discover services](svg/Microsoft_Azure_OneHome/AllServices.svg) |  |
 | [Resource Graph Visualizer](svg/Microsoft_Azure_OneInventory/ResourceGraphVisualizer.svg) | Microsoft.Resources/ resourceGraphVisualizer |
 | [Change Analysis](svg/Microsoft_Azure_OneInventory/ResourceChange.svg) | Microsoft.Resources/ resourceChange |
 | [My Resource](svg/Microsoft_Azure_OneInventory/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
