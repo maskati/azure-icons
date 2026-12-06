@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.0.1 on 2026-11-29.
+Extracted from Azure Portal version 18.462.0.1 on 2026-12-06.
 
 [View icons](https://wshamroukh.github.io/azure-icons/)
 
@@ -249,6 +249,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Managed Instance for Apache Cassandra](svg/Microsoft_Azure_DocumentDB/DocumentDBCassandraClusters.svg) | Microsoft.DocumentDB/ cassandraClusters |
 | [Azure Managed Lustre](svg/Microsoft_Azure_StorageCache/AmlFileSystems.svg) | Microsoft.StorageCache/ amlFilesystems |
 | [Azure Managed Redis](svg/AzureCacheExtension/RedisEnterpriseAsset.svg) | Microsoft.Cache/ RedisEnterprise |
+| [Azure Managed Valkey](svg/Microsoft_Azure_Odyssey/PortalOdyssey.svg) | Microsoft.Cache/ valkey |
 | [Azure Maps Account](svg/Microsoft_Azure_LocationServices/Maps.svg) | Microsoft.Maps/ accounts |
 | [Azure Maps Creator Resource](svg/Microsoft_Azure_LocationServices/Creator.svg) | Microsoft.Maps/ accounts/ creators |
 | [Azure Migrate](svg/Microsoft_Azure_Migrate/AzureMigrationHub.svg) |  |
@@ -465,6 +466,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Data replication vault](svg/Microsoft_Azure_Stack_Migrate/ASRV2ReplicationVaultResource.svg) | Microsoft.DataReplication/ replicationVaults |
 | [Data Share](svg/Microsoft_Azure_DataShare/DataShare.svg) | Microsoft.DataShare/ accounts |
 | [Data Share Invitation](svg/Microsoft_Azure_DataShare/InvitationsBrowse.svg) |  |
+| [Database](svg/Oracle_Databases_At_Azure/oracle_container_database.svg) | Oracle.Database/ cloudVmClusters/ databases |
 | [Database for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_DB_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ databaseInstances |
 | [Database service](svg/SqlAzureExtension/SqlService.svg) |  |
 | [Database watcher](svg/Microsoft_Azure_DatabaseInsights/DatabaseWatcher.svg) | Microsoft.DatabaseWatcher/ watchers |
@@ -1002,6 +1004,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Pipeline](svg/Microsoft_Azure_DataFactory/Pipeline.svg) |  |
 | [Playwright Testing (Classic)](svg/Microsoft_Azure_PlaywrightService/PlaywrightService.svg) | Microsoft.AzurePlaywrightService/ accounts |
 | [Playwright Workspace](svg/Microsoft_Azure_CloudNativeTesting/PlaywrightWorkspace.svg) | Microsoft.LoadTestService/ playwrightworkspaces |
+| [Pluggable Database](svg/Oracle_Databases_At_Azure/oracle_pluggable_database.svg) | Oracle.Database/ cloudVmClusters/ databases/ pluggableDatabases |
 | [Pod Disruption Budgets](svg/Microsoft_Azure_ArcClusterUX/UpgradeInsightsPodDisruptionBudgets.svg) | Microsoft.Arc/ upgradeInsightsPodDisruptionBudgets |
 | [Policies Overview](svg/Microsoft_AAD_IAM/PolicyOverview.svg) |  |
 | [Policy](svg/Microsoft_AAD_IAM/ClassicPolicyListBlade.svg) |  |
@@ -1035,6 +1038,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Privileged Identity Management Quickstart](svg/Microsoft_AAD_IAM/QuickStart.svg) |  |
 | [Probing Gateway](svg/Microsoft_Azure_PrivateTrafficManager/ProbingGateway.svg) | Microsoft.Network/ probingGateways |
 | [Product Overview](svg/Microsoft_EngOps_Product/ProductOverview.svg) |  |
+| [Professional Service](svg/Microsoft_Azure_Marketplace/ProfessionalService.svg) | Microsoft.ProfessionalService/ resources |
 | [Professional Service](svg/Microsoft_Azure_MarketplaceTransact/ProfessionalService.svg) | Microsoft.ProfessionalService/ resources |
 | [Profile](svg/Microsoft_Azure_NetworkSecurityPerimeter/Profile.svg) | Microsoft.Network/ networkSecurityPerimeters/ profiles |
 | [Project](svg/Microsoft_Azure_DevCenter/Project.svg) | Microsoft.DevCenter/ projects |
