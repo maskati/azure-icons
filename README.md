@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.1.1 on 2026-12-08.
+Extracted from Azure Portal version 18.462.2.1 on 2026-12-09.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -234,6 +234,10 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Local](svg/Microsoft_AzureStackHCI_PortalExtension/AszBrowseUpdates.svg) | microsoft.azurestackhci/ clusters/ updateSummaries |
 | [Azure Local](svg/Microsoft_AzureStackHCI_PortalExtension/AszBrowseHistory.svg) | microsoft.azurestackhci/ clusters/ updates/ updateRuns |
 | [Azure Stack  Preview](svg/Microsoft_AzureStackHCI_PortalExtension/AzureEdgeNodePool.svg) | Microsoft.AzureStackHCI/ devicePools |
+| [Private.AccessPoint access point accounts network](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_networks_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ networks |
+| [Private.AccessPoint access point accounts device](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_devices_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ devices |
+| [Private.AccessPoint access point accounts Azure virtual desktop](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_azurevirtualdesktops_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ azurevirtualdesktops |
+| [Private.AccessPoint access point account](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts |
 | [Activity log](svg/Microsoft_Azure_ActivityLog/ActivityLogAsset.svg) |  |
 | [Microsoft Entra Connect Health](svg/Microsoft_Azure_ADHybridHealth/RootAsset.svg) |  |
 | [Device Update for IoT Hub](svg/Microsoft_Azure_ADU/IotDUResource.svg) | Microsoft.DeviceUpdate/ accounts |
@@ -574,8 +578,8 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Education](svg/Microsoft_Azure_Education/Education.svg) |  |
 | [Elastic SAN](svg/Microsoft_Azure_ElasticSan/ElasticSan.svg) | Microsoft.ElasticSan/ elasticsans |
 | [Logic app](svg/Microsoft_Azure_EMA/Workflow.svg) | Microsoft.Logic/ workflows |
-| [Connector Namespace (preview)](svg/Microsoft_Azure_EMA/ConnectorGatewayResources.svg) | Microsoft.Web/ connectorGateways |
-| [Connector Namespace (preview)](svg/Microsoft_Azure_EMA/ConnectorGateway.svg) |  |
+| [Connector Namespace](svg/Microsoft_Azure_EMA/ConnectorGatewayResources.svg) | Microsoft.Web/ connectorGateways |
+| [Connector Namespace](svg/Microsoft_Azure_EMA/ConnectorGateway.svg) |  |
 | [Managed connector](svg/Microsoft_Azure_EMA/ManagedConnector.svg) | Microsoft.Logic/ integrationServiceEnvironments/ managedApis |
 | [Logic app template](svg/Microsoft_Azure_EMA/LogicAppsTemplate.svg) | Microsoft.Logic/ templates |
 | [Integration account](svg/Microsoft_Azure_EMA/IntegrationAccount.svg) | Microsoft.Logic/ integrationAccounts |
