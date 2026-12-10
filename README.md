@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.2.1 on 2026-12-09.
+Extracted from Azure Portal version 18.462.2.1 on 2026-12-10.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -34,7 +34,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Dell PowerScale](svg/Azure_MarketPlace_NativeISVService/DellStorage.svg) | dell.storage/ filesystems |
 | [Commvault Cloud](svg/Azure_MarketPlace_NativeISVService/CommvaultOverview.svg) |  |
 | [Commvault Cloud Account](svg/Azure_MarketPlace_NativeISVService/CommvaultCloudAccounts.svg) | Commvault.ContentStore/ cloudAccounts |
-| [Astro Organization](svg/Azure_MarketPlace_NativeISVService/Astronomer.svg) | astronomer.astro/ organizations |
 | [NGINXaaS](svg/Azure_Marketplace_NGINX/Nginx.svg) | NGINX.NGINXPLUS/ nginxDeployments |
 | [Local Rulestack for Cloud NGFW by Palo Alto Networks](svg/Azure_Marketplace_PaloAltoNetworks_Cloudngfw/PaloAltoNetworksLocalRulestack.svg) | PaloAltoNetworks.Cloudngfw/ localRulestacks |
 | [Global Rulestack](svg/Azure_Marketplace_PaloAltoNetworks_Cloudngfw/PaloAltoNetworksGlobalRulestack.svg) | PaloAltoNetworks.Cloudngfw/ globalRulestacks |
@@ -589,6 +588,10 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [API connection](svg/Microsoft_Azure_EMA/ApiConnection.svg) | Microsoft.Web/ connections |
 | [Email Communication Service](svg/Microsoft_Azure_EmailCommunicationServices/EmailCommunicationService.svg) | Microsoft.Communication/ EmailServices |
 | [Email Communication Services Domain](svg/Microsoft_Azure_EmailCommunicationServices/EmailCommunicationServicesDomain.svg) | Microsoft.Communication/ EmailServices/ Domains |
+| [Azure Encrypted Transport](svg/Microsoft_Azure_EncryptedTransport/AzureEncryptedTransport.svg) |  |
+| [Device](svg/Microsoft_Azure_EncryptedTransport/Devices.svg) | Private.EncryptedTransport/ encryptedTransportAccounts/ devices |
+| [Device profile](svg/Microsoft_Azure_EncryptedTransport/DeviceProfiles.svg) | Private.EncryptedTransport/ encryptedTransportAccounts/ deviceProfiles |
+| [Account](svg/Microsoft_Azure_EncryptedTransport/Accounts.svg) | Private.EncryptedTransport/ encryptedTransportAccounts |
 | [My Resource](svg/Microsoft_Azure_ESI/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
 | [Event Grid Topic Space](svg/Microsoft_Azure_EventGrid/TopicSpace.svg) | Microsoft.EventGrid/ namespaces/ topicSpaces |
 | [Event Grid Topic](svg/Microsoft_Azure_EventGrid/Topic.svg) | Microsoft.EventGrid/ topics |
@@ -807,6 +810,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Monitor](svg/Microsoft_Azure_Monitoring/AzureMonitoring.svg) |  |
 | [Autoscale](svg/Microsoft_Azure_Monitoring/Autoscale.svg) |  |
 | [Azure Monitor pipeline](svg/Microsoft_Azure_Monitoring/AzureEdgePipeline.svg) | Microsoft.monitor/ pipelineGroups |
+| [Observability agent](svg/Microsoft_Azure_Monitoring_AIExperiences/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
 | [Issue](svg/Microsoft_Azure_Monitoring_AIExperiences/Issue.svg) | microsoft.monitor/ accounts/ issues |
 | [Smart detector alert rule](svg/Microsoft_Azure_Monitoring_Alerts/SmartDetectorAlertRule.svg) | microsoft.alertsmanagement/ smartdetectoralertrules |
 | [Observability agent](svg/Microsoft_Azure_Monitoring_Alerts/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
@@ -1090,7 +1094,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [BareMetal Instance](svg/Microsoft_Azure_SapHanaInstances/BareMetalInstance.svg) | Microsoft.BareMetalInfrastructure/ bareMetalInstances |
 | [Azure Large Instance](svg/Microsoft_Azure_SapHanaInstances/AzureLargeInstance.svg) | Microsoft.AzureLargeInstance/ azureLargeInstances |
 | [Virtual Instance for SAP solutions](svg/Microsoft_Azure_SAPManagement/SapVirtualInstanceAsset.svg) | Microsoft.Workloads/ sapVirtualInstances |
-| [Azure Center for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAPOnAzure.svg) |  |
+| [Azure Workload Center for SAP](svg/Microsoft_Azure_SAPManagement/SAPOnAzure.svg) |  |
 | [Database for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_DB_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ databaseInstances |
 | [Central service instance for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_Central_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ centralInstances |
 | [App server instance for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_App_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ applicationInstances |
