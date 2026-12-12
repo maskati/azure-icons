@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.2.1 on 2026-12-11.
+Extracted from Azure Portal version 18.482.0.1 on 2026-12-12.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -811,6 +811,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Monitor](svg/Microsoft_Azure_Monitoring/AzureMonitoring.svg) |  |
 | [Autoscale](svg/Microsoft_Azure_Monitoring/Autoscale.svg) |  |
 | [Azure Monitor pipeline](svg/Microsoft_Azure_Monitoring/AzureEdgePipeline.svg) | Microsoft.monitor/ pipelineGroups |
+| [Observability agent](svg/Microsoft_Azure_Monitoring_AIExperiences/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
 | [Issue](svg/Microsoft_Azure_Monitoring_AIExperiences/Issue.svg) | microsoft.monitor/ accounts/ issues |
 | [Smart detector alert rule](svg/Microsoft_Azure_Monitoring_Alerts/SmartDetectorAlertRule.svg) | microsoft.alertsmanagement/ smartdetectoralertrules |
 | [Observability agent](svg/Microsoft_Azure_Monitoring_Alerts/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
