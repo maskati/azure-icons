@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.462.0.1 on 2026-12-06.
+Extracted from Azure Portal version 18.482.0.1 on 2026-12-13.
 
 [View icons](https://wshamroukh.github.io/azure-icons/)
 
@@ -23,6 +23,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Access Connector for Azure Databricks](svg/Microsoft_Azure_Databricks/AccessConnector.svg) | Microsoft.Databricks/ accessConnectors |
 | [Access Control List](svg/Microsoft_Azure_NetworkCloud/AccessControlListsResource.svg) | Microsoft.ManagedNetworkFabric/ accessControlLists |
 | [Access Review](svg/Microsoft_AAD_IAM/ReviewAccessBlade.svg) |  |
+| [Account](svg/Microsoft_Azure_EncryptedTransport/Accounts.svg) | Private.EncryptedTransport/ encryptedTransportAccounts |
 | [Account Lockout](svg/Microsoft_AAD_IAM/AccountLockoutBlade.svg) |  |
 | [Action group](svg/Microsoft_Azure_Monitoring_Alerts/ActionGroup.svg) | microsoft.insights/ actiongroups |
 | [Activity](svg/Microsoft_Azure_DataFactory/Activity.svg) |  |
@@ -97,6 +98,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Anyscale Workspace](svg/Microsoft_Azure_ContainerService/AnyscaleWorkspacesDev.svg) | Private.AnyscaleDev/ clouds/ projects/ workspaces |
 | [Anyscale Workspace](svg/Microsoft_Azure_ContainerService/AnyscaleWorkspacesStaging.svg) | Private.AnyscaleStaging/ clouds/ projects/ workspaces |
 | [Apache Spark pool](svg/Microsoft_Azure_Synapse/SparkPool.svg) | Microsoft.Synapse/ workspaces/ bigDataPools |
+| [API](svg/Microsoft_Azure_ApiManagement/Api.svg) | Microsoft.ApiManagement/ service/ apis |
 | [Api App](svg/WebsitesExtension/Apiapp.svg) |  |
 | [API Center](svg/Microsoft_Azure_ApiManagement/Center.svg) | Microsoft.ApiCenter/ services |
 | [API connection](svg/Microsoft_Azure_EMA/ApiConnection.svg) | Microsoft.Web/ connections |
@@ -138,7 +140,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Arc Load Balancer](svg/Microsoft_Azure_ArcNetworking/ArcNetworking.svg) | microsoft.kubernetesruntime/ loadbalancers |
 | [Artifact Signing Account](svg/Microsoft_Azure_CodeSigning/CodeSigningAccounts.svg) | Microsoft.CodeSigning/ codesigningaccounts |
 | [Artifact Signing Account (Private)](svg/Microsoft_Azure_CodeSigning/PrivateCodeSigningAccounts.svg) | Private.CodeSigning/ codesigningaccounts |
-| [Astro Organization](svg/Azure_MarketPlace_NativeISVService/Astronomer.svg) | astronomer.astro/ organizations |
 | [Attestation provider](svg/Microsoft_Azure_Attestation/AttestResource.svg) | Microsoft.Attestation/ attestationProviders |
 | [Audit Log](svg/Microsoft_AAD_IAM/AuditLogs.svg) |  |
 | [Auth Method](svg/Microsoft_AAD_IAM/AdminAuthMethodsBlade.svg) |  |
@@ -173,7 +174,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Arc private link scope](svg/Microsoft_Azure_HybridCompute/AzureArcPrivateLinkScope.svg) | Microsoft.HybridCompute/ privateLinkScopes |
 | [Azure Arc virtual machine](svg/Microsoft_Azure_HybridCompute/ArcVirtualMachines.svg) | Microsoft.All/ arcVirtualMachines |
 | [Azure Cache for Redis](svg/AzureCacheExtension/CacheAsset.svg) | Microsoft.Cache/ Redis |
-| [Azure Center for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAPOnAzure.svg) |  |
 | [Azure Cloud HSM](svg/Microsoft_Azure_CloudHSM/CloudHSM.svg) | Microsoft.HardwareSecurityModules/ cloudHsmClusters |
 | [Azure compute gallery](svg/Microsoft_Azure_DiskMgmt/SharedImageGallery.svg) | Microsoft.Compute/ galleries |
 | [Azure Copilot admin center](svg/Microsoft_Azure_Copilot/CopilotSettingsAsset.svg) |  |
@@ -212,6 +212,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Edge Hardware Center](svg/Microsoft_Azure_EdgeOrder/AzureEdgeDevice.svg) |  |
 | [Azure Edge Hardware Center Address](svg/Microsoft_Azure_EdgeOrder/AllAddressResources.svg) | Microsoft.EdgeOrder/ addresses |
 | [Azure Enclave](svg/Microsoft_Azure_VirtualEnclaves/AzureVirtualEnclave.svg) |  |
+| [Azure Encrypted Transport](svg/Microsoft_Azure_EncryptedTransport/AzureEncryptedTransport.svg) |  |
 | [Azure HDInsight on AKS cluster](svg/Microsoft_Azure_HDInsight/HDInsightClusterGen2.svg) |  |
 | [Azure HDInsight on AKS cluster pool](svg/Microsoft_Azure_HDInsight/HDInsightClusterPool.svg) |  |
 | [Azure Health Data and AI Services](svg/Microsoft_Healthcare_APIs/HealthDataAIServices.svg) | Microsoft.Test/ healthDataAIServices |
@@ -300,6 +301,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Workbook Template](svg/AppInsightsExtension/WorkbookTemplates.svg) | microsoft.insights/ workbooktemplates |
 | [Azure Workload Center for EHR](svg/Microsoft_Azure_WorkloadHub/EHRWorkloadResource.svg) |  |
 | [Azure Workload Center for Oracle](svg/Microsoft_Azure_WorkloadHub/OracleWorkloadResource.svg) |  |
+| [Azure Workload Center for SAP](svg/Microsoft_Azure_SAPManagement/SAPOnAzure.svg) |  |
 | [B2C Tenant](svg/Microsoft_AAD_B2CAdmin/B2CTenant.svg) | Microsoft.AzureActiveDirectory/ b2cDirectories |
 | [Backup](svg/Microsoft_Azure_NetApp/NfsBackups.svg) | Microsoft.NetApp/ netAppAccounts/ backupVaults/ backups |
 | [Backup center](svg/Microsoft_Azure_DataProtection/BackupCenter.svg) |  |
@@ -333,7 +335,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Capacity Reservation Group](svg/Microsoft_Azure_Compute/CapacityReservationGroup.svg) | Microsoft.Compute/ capacityReservationGroups |
 | [Carbon optimization](svg/Microsoft_Azure_Sustainability/Sustainability.svg) |  |
 | [Catalog](svg/Microsoft_AAD_IAM/CatalogListBlade.svg) |  |
-| [Catalog](svg/Microsoft_Azure_VirtualEnclaves/Catalog.svg) | Microsoft.Mission/ catalogs |
 | [Central service instance for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_Central_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ centralInstances |
 | [Certificate](svg/Microsoft_Azure_HybridCompute/MachineInventoryCertificates.svg) | Microsoft.GuestConfiguration/ certificates |
 | [Certificate](svg/Microsoft_Azure_KeyVault/Certificate.svg) |  |
@@ -497,8 +498,10 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Dev center](svg/Microsoft_Azure_DevCenter/DevCenter.svg) | Microsoft.DevCenter/ devcenters |
 | [Dev Tunnels Domain](svg/Microsoft_Azure_DevTunnels/devtunnels.svg) | microsoft.devtunnels/ tunnelplans |
 | [Device](svg/Microsoft_Azure_EdgeOrder/AllZtpOrderItemResources.svg) | Microsoft.EdgeOrder/ virtual_orderItems |
+| [Device](svg/Microsoft_Azure_EncryptedTransport/Devices.svg) | Private.EncryptedTransport/ encryptedTransportAccounts/ devices |
 | [Device](svg/Microsoft_Azure_HybridCompute/MecmDevices.svg) | Microsoft.HybridCompute/ machinesMecmDevice |
 | [Device Overview](svg/Microsoft_AAD_IAM/DevicesOverview.svg) |  |
+| [Device profile](svg/Microsoft_Azure_EncryptedTransport/DeviceProfiles.svg) | Private.EncryptedTransport/ encryptedTransportAccounts/ deviceProfiles |
 | [Device Settings](svg/Microsoft_AAD_IAM/DeviceSettingsBlade.svg) |  |
 | [Device Update for IoT Hub](svg/Microsoft_Azure_ADU/IotDUResource.svg) | Microsoft.DeviceUpdate/ accounts |
 | [Devices](svg/Microsoft_Intune_Devices/DeviceEntryBladeAsset.svg) |  |
@@ -514,6 +517,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Diagnostic settings](svg/Microsoft_Azure_Monitoring/AzureMonitoringSubscriptionalLevelDiagnosticsDetail.svg) | Microsoft.Insights/ diagnosticSettings |
 | [DICOM service](svg/Microsoft_Healthcare_APIs/DicomService.svg) | Microsoft.HealthcareApis/ workspaces/ dicomservices |
 | [Discount](svg/Microsoft_Azure_Reservations/DiscountBrowseAsset.svg) | Microsoft.BillingBenefits/ discounts |
+| [Discover services](svg/Microsoft_Azure_OneHome/AllServices.svg) |  |
 | [Disk](svg/Microsoft_Azure_DiskMgmt/Disk.svg) | Microsoft.Compute/ disks |
 | [Disk (classic)](svg/Microsoft_Azure_Classic_Compute/Disks.svg) | Microsoft.ClassicStorage/ storageAccounts/ disks |
 | [Disk Access](svg/Microsoft_Azure_DiskMgmt/DiskAccess.svg) | Microsoft.Compute/ diskAccesses |
@@ -975,6 +979,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Notification Hub](svg/Microsoft_Azure_NotificationHubs/NotificationHub.svg) | Microsoft.NotificationHubs/ namespaces/ notificationHubs |
 | [Notification Hub Namespace](svg/Microsoft_Azure_NotificationHubs/Namespace.svg) | Microsoft.NotificationHubs/ namespaces |
 | [OATH Token](svg/Microsoft_AAD_IAM/HardwareTokensBlade.svg) |  |
+| [Observability agent](svg/Microsoft_Azure_Monitoring_AIExperiences/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
 | [Observability agent](svg/Microsoft_Azure_Monitoring_Alerts/ObservabilityAgent.svg) | microsoft.monitor/ observabilityagents |
 | [On-premises data gateway](svg/Microsoft_Azure_EMA/Gateway.svg) | Microsoft.Web/ connectionGateways |
 | [One-time Bypass](svg/Microsoft_AAD_IAM/OneTimeBypassBlade.svg) |  |
@@ -1034,6 +1039,10 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Private Offer Management](svg/Microsoft_Azure_Marketplace/PrivateOffersCenter.svg) |  |
 | [Private Segmentation Manager](svg/Microsoft_Azure_ZeroTrustSegmentation/PrivateSegmentationManagers.svg) | Private.ZeroTrustSegmentation/ segmentationManagers |
 | [Private Traffic Manager Profile](svg/Microsoft_Azure_PrivateTrafficManager/PrivateTrafficManagerProfile.svg) | Microsoft.Network/ privateTrafficManagerProfiles |
+| [Private.AccessPoint access point account](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts |
+| [Private.AccessPoint access point accounts Azure virtual desktop](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_azurevirtualdesktops_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ azurevirtualdesktops |
+| [Private.AccessPoint access point accounts device](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_devices_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ devices |
+| [Private.AccessPoint access point accounts network](svg/Microsoft_Azure_AccessPoint/private_accesspoint_accesspointaccounts_networks_2026_01_01_preview.svg) | private.accesspoint/ accesspointaccounts/ networks |
 | [Privileged Identity Management Browse](svg/Microsoft_AAD_IAM/ArmResourceBrowseBlade.svg) |  |
 | [Privileged Identity Management Quickstart](svg/Microsoft_AAD_IAM/QuickStart.svg) |  |
 | [Probing Gateway](svg/Microsoft_Azure_PrivateTrafficManager/ProbingGateway.svg) | Microsoft.Network/ probingGateways |
