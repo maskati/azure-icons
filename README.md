@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.0.1 on 2026-12-15.
+Extracted from Azure Portal version 18.482.0.1 on 2026-12-16.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -750,7 +750,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Azure Maps Account](svg/Microsoft_Azure_LocationServices/Maps.svg) | Microsoft.Maps/ accounts |
 | [Azure Maps Creator Resource](svg/Microsoft_Azure_LocationServices/Creator.svg) | Microsoft.Maps/ accounts/ creators |
 | [Customer Lockbox for Microsoft Azure](svg/Microsoft_Azure_Lockbox/AzureLockbox.svg) |  |
-| [Recurring Bulk Action (Preview)](svg/Microsoft_Azure_Maintenance/ScheduledAction.svg) | Microsoft.Compute/ scheduledActions |
+| [Scheduled Action (Preview)](svg/Microsoft_Azure_Maintenance/ScheduledAction.svg) | Microsoft.ComputeSchedule/ scheduledActions |
 | [Maintenance Configuration](svg/Microsoft_Azure_Maintenance/MaintenanceConfiguration.svg) | Microsoft.Maintenance/ maintenanceConfigurations |
 | [Azure Key Vault Managed HSM](svg/Microsoft_Azure_ManagedHSM/ManagedHSM.svg) | Microsoft.KeyVault/ managedHSMs |
 | [Lab](svg/Microsoft_Azure_ManagedLab/LegacyLab.svg) | Microsoft.LabServices/ labAccounts/ labs |
@@ -908,10 +908,11 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Internal Network](svg/Microsoft_Azure_NetworkCloud/InternalNetworkResource.svg) | Microsoft.ManagedNetworkFabric/ l3IsolationDomains/ internalNetworks |
 | [Network Fabric Resource](svg/Microsoft_Azure_NetworkCloud/FabricResources.svg) | Microsoft.ManagedNetworkFabric/ fabricResources |
 | [External Network](svg/Microsoft_Azure_NetworkCloud/ExternalNetworkResource.svg) | Microsoft.ManagedNetworkFabric/ l3IsolationDomains/ externalNetworks |
-| [Network Bootstrap Interface (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapInterfacesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices/ networkBootstrapInterfaces |
-| [Network Bootstrap Device (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices |
+| [Network Bootstrap Interface](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapInterfacesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices/ networkBootstrapInterfaces |
+| [Network Bootstrap Device](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices |
 | [Access Control List](svg/Microsoft_Azure_NetworkCloud/AccessControlListsResource.svg) | Microsoft.ManagedNetworkFabric/ accessControlLists |
 | [Volume](svg/Microsoft_Azure_NetworkCloud/VolumeResource.svg) | Microsoft.NetworkCloud/ volumes |
+| [Volume](svg/Microsoft_Azure_NetworkCloud/VirtualMachineVolumesResource.svg) | Microsoft.NetworkCloud/ virtualMachineVolumes |
 | [Volume](svg/Microsoft_Azure_NetworkCloud/ClusterVolumeResource.svg) | Microsoft.NetworkCloud/ clusterVolumes |
 | [Virtual Machine Console](svg/Microsoft_Azure_NetworkCloud/ConsoleResource.svg) | Microsoft.NetworkCloud/ virtualMachines/ consoles |
 | [Virtual Machine (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/VirtualMachineResource.svg) | Microsoft.NetworkCloud/ virtualMachines |
@@ -919,6 +920,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Trunked Network](svg/Microsoft_Azure_NetworkCloud/ClusterTrunkedNetworksResource.svg) | Microsoft.NetworkCloud/ clusterTrunkedNetworks |
 | [Storage Appliance](svg/Microsoft_Azure_NetworkCloud/StorageApplianceResource.svg) | Microsoft.NetworkCloud/ storageAppliances |
 | [Storage Appliance](svg/Microsoft_Azure_NetworkCloud/ClusterStorageApplianceResource.svg) | Microsoft.NetworkCloud/ clusterStorageAppliances |
+| [Kubernetes Cluster Feature](svg/Microsoft_Azure_NetworkCloud/NAKSClusterFeaturesResource.svg) | Microsoft.NetworkCloud/ naksClusterFeaturesResource |
 | [Kubernetes Cluster Feature](svg/Microsoft_Azure_NetworkCloud/FeatureResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters/ features |
 | [Kubernetes Cluster (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NexusAksClusterResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters |
 | [Kubernetes Cluster (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NexusClusterAksClusterResource.svg) | Microsoft.NetworkCloud/ clusterKubernetesClusters |
@@ -926,7 +928,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Layer 3 Network](svg/Microsoft_Azure_NetworkCloud/ClusterLayer3NetworksResource.svg) | Microsoft.NetworkCloud/ clusterL3Networks |
 | [Layer 2 Network](svg/Microsoft_Azure_NetworkCloud/Layer2NetworksResource.svg) | Microsoft.NetworkCloud/ l2Networks |
 | [Layer 2 Network](svg/Microsoft_Azure_NetworkCloud/ClusterLayer2NetworksResource.svg) | Microsoft.NetworkCloud/ clusterL2Networks |
-| [Kubernetes Version (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/KubernetesVersionsResource.svg) | Microsoft.NetworkCloud/ kubernetesVersions |
+| [Kubernetes Version](svg/Microsoft_Azure_NetworkCloud/KubernetesVersionsResource.svg) | Microsoft.NetworkCloud/ kubernetesVersions |
 | [Compute Rack](svg/Microsoft_Azure_NetworkCloud/ComputeRackResource.svg) | Microsoft.NetworkCloud/ racks |
 | [Compute Rack](svg/Microsoft_Azure_NetworkCloud/ClusterComputeRackResource.svg) | Microsoft.NetworkCloud/ clusterRacks |
 | [Workload Resource](svg/Microsoft_Azure_NetworkCloud/clusterWorkloadResources.svg) | Microsoft.NetworkCloud/ clusterWorkloadResources |
@@ -939,11 +941,13 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Cluster](svg/Microsoft_Azure_NetworkCloud/ClusterResource.svg) | Microsoft.NetworkCloud/ clusters |
 | [Cloud Services Network](svg/Microsoft_Azure_NetworkCloud/ClusterCloudServicesNet.svg) | Microsoft.NetworkCloud/ clusterCloudServicesNetworks |
 | [Cloud Services Network](svg/Microsoft_Azure_NetworkCloud/CloudServicesNet.svg) | Microsoft.NetworkCloud/ cloudServicesNetworks |
+| [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/ClusterWorkloadPlacementMachineResource.svg) | Microsoft.NetworkCloud/ clusterWorkloadPlacementMachines |
 | [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/ClusterBareMetalMachineResource.svg) | Microsoft.NetworkCloud/ clusterBareMetalMachines |
 | [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/BareMetalMachineResource.svg) | Microsoft.NetworkCloud/ bareMetalMachines |
+| [Agent Pool](svg/Microsoft_Azure_NetworkCloud/NAKSClusterAgentPoolResource.svg) | Microsoft.NetworkCloud/ naksClusterAgentPoolResource |
 | [Agent Pool](svg/Microsoft_Azure_NetworkCloud/AgentPoolResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters/ agentPools |
-| [Access Bridge (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/ClusterAccessBridgeResource.svg) | Microsoft.NetworkCloud/ clusterAccessBridges |
-| [Access Bridge (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/AccessBridgeResource.svg) | Microsoft.NetworkCloud/ accessBridges |
+| [Access Bridge](svg/Microsoft_Azure_NetworkCloud/ClusterAccessBridgeResource.svg) | Microsoft.NetworkCloud/ clusterAccessBridges |
+| [Access Bridge](svg/Microsoft_Azure_NetworkCloud/AccessBridgeResource.svg) | Microsoft.NetworkCloud/ accessBridges |
 | [My Resource](svg/Microsoft_Azure_NetworkCopilotExtension/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
 | [Network Security Perimeter](svg/Microsoft_Azure_NetworkSecurityPerimeter/NetworkSecurityPerimeter.svg) | Microsoft.Network/ networkSecurityPerimeters |
 | [Profile](svg/Microsoft_Azure_NetworkSecurityPerimeter/Profile.svg) | Microsoft.Network/ networkSecurityPerimeters/ profiles |
