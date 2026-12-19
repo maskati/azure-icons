@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.3.1 on 2026-12-18.
+Extracted from Azure Portal version 18.482.3.1 on 2026-12-19.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -199,7 +199,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Multifactor authentication](svg/Microsoft_AAD_IAM/MultifactorAuthenticationRootAsset.svg) |  |
 | [Microsoft Entra ID Protection](svg/Microsoft_AAD_IAM/IdentityProtectionRootAsset.svg) |  |
 | [Microsoft Entra authentication methods](svg/Microsoft_AAD_IAM/AuthenticationMethodsRootAsset.svg) |  |
-| [Private Link for Microsoft Entra ID](svg/Microsoft_AAD_IAM/PrivateLinkForAzureAD.svg) | microsoft.aadiam/ privateLinkForAzureAD |
 | [Groups](svg/Microsoft_AAD_IAM/GroupsManagement.svg) |  |
 | [Tenant properties](svg/Microsoft_AAD_IAM/TenantProperties.svg) |  |
 | [User settings](svg/Microsoft_AAD_IAM/DirectoryUserSettings.svg) |  |
