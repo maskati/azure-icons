@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.0.1 on 2026-12-13.
+Extracted from Azure Portal version 18.482.3.1 on 2026-12-20.
 
 [View icons](https://wshamroukh.github.io/azure-icons/)
 
@@ -18,8 +18,8 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [1ES Build Cache](svg/Microsoft_Azure_CloudTest/CloudTestBuildCache.svg) | Microsoft.CloudTest/ buildcaches |
 | [1ES Hosted Pool](svg/Microsoft_Azure_CloudTest/HostedPools.svg) | Microsoft.CloudTest/ hostedpools |
 | [1ES Image](svg/Microsoft_Azure_CloudTest/CloudTestImages.svg) | Microsoft.CloudTest/ images |
-| [Access Bridge (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/AccessBridgeResource.svg) | Microsoft.NetworkCloud/ accessBridges |
-| [Access Bridge (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/ClusterAccessBridgeResource.svg) | Microsoft.NetworkCloud/ clusterAccessBridges |
+| [Access Bridge](svg/Microsoft_Azure_NetworkCloud/AccessBridgeResource.svg) | Microsoft.NetworkCloud/ accessBridges |
+| [Access Bridge](svg/Microsoft_Azure_NetworkCloud/ClusterAccessBridgeResource.svg) | Microsoft.NetworkCloud/ clusterAccessBridges |
 | [Access Connector for Azure Databricks](svg/Microsoft_Azure_Databricks/AccessConnector.svg) | Microsoft.Databricks/ accessConnectors |
 | [Access Control List](svg/Microsoft_Azure_NetworkCloud/AccessControlListsResource.svg) | Microsoft.ManagedNetworkFabric/ accessControlLists |
 | [Access Review](svg/Microsoft_AAD_IAM/ReviewAccessBlade.svg) |  |
@@ -52,6 +52,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Advisor](svg/Microsoft_Azure_Expert/AzureAdvisor.svg) |  |
 | [Agent ID](svg/Microsoft_AAD_RegisteredApps/AgentIdentity.svg) |  |
 | [Agent Pool](svg/Microsoft_Azure_NetworkCloud/AgentPoolResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters/ agentPools |
+| [Agent Pool](svg/Microsoft_Azure_NetworkCloud/NAKSClusterAgentPoolResource.svg) | Microsoft.NetworkCloud/ naksClusterAgentPoolResource |
 | [Agent Private Access](svg/Microsoft_Azure_Chaos/privateAccess.svg) | microsoft.chaos/ privateaccesses |
 | [AgentGrid](svg/Microsoft_Azure_AgentFabric/AgentFabric.svg) | Microsoft.NetworkSecurity/ agentFabrics |
 | [AgentGrid](svg/Microsoft_Azure_AgentFabric/AgentFabricHome.svg) |  |
@@ -313,6 +314,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Barcode scanner](svg/Microsoft_Intune_Edu/BarcodeScanner.svg) |  |
 | [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/BareMetalMachineResource.svg) | Microsoft.NetworkCloud/ bareMetalMachines |
 | [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/ClusterBareMetalMachineResource.svg) | Microsoft.NetworkCloud/ clusterBareMetalMachines |
+| [Bare Metal Machine](svg/Microsoft_Azure_NetworkCloud/ClusterWorkloadPlacementMachineResource.svg) | Microsoft.NetworkCloud/ clusterWorkloadPlacementMachines |
 | [BareMetal Instance](svg/Microsoft_Azure_SapHanaInstances/BareMetalInstance.svg) | Microsoft.BareMetalInfrastructure/ bareMetalInstances |
 | [Base Database](svg/Oracle_Databases_At_Azure/oracle_basedb.svg) | oracle.database/ dbsystems |
 | [Baseline settings assignment](svg/Microsoft_Azure_HybridCompute/BaselineSettingsAssignments.svg) | Microsoft.MachineConfiguration/ baselineSettingsAssignments |
@@ -399,6 +401,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Connection](svg/Microsoft_Azure_CtsExtension/CloudTransferConnection.svg) | Microsoft.AzureDataTransfer/ Connections |
 | [Connection](svg/Microsoft_Azure_HybridNetworking/Connection.svg) | Microsoft.Network/ connections |
 | [Connector Namespace](svg/Microsoft_Azure_EMA/ConnectorGateway.svg) |  |
+| [Connector Namespace](svg/Microsoft_Azure_EMA/ConnectorGatewayBreadcrumbAnchor.svg) |  |
 | [Connector Namespace](svg/Microsoft_Azure_EMA/ConnectorGatewayResources.svg) | Microsoft.Web/ connectorGateways |
 | [Consistency group](svg/Microsoft_Azure_NetApp/NfsConsistencyGroup.svg) | Microsoft.NetApp/ netAppAccounts/ consistencyGroups |
 | [Container App](svg/WebsitesExtension/ContainerApp.svg) | Microsoft.App/ containerApps |
@@ -730,12 +733,13 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Kubernetes Cluster (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NexusAksClusterResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters |
 | [Kubernetes Cluster (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NexusClusterAksClusterResource.svg) | Microsoft.NetworkCloud/ clusterKubernetesClusters |
 | [Kubernetes Cluster Feature](svg/Microsoft_Azure_NetworkCloud/FeatureResource.svg) | Microsoft.NetworkCloud/ kubernetesClusters/ features |
+| [Kubernetes Cluster Feature](svg/Microsoft_Azure_NetworkCloud/NAKSClusterFeaturesResource.svg) | Microsoft.NetworkCloud/ naksClusterFeaturesResource |
 | [Kubernetes Fleet Manager](svg/Microsoft_Azure_KubernetesFleet/Fleets.svg) | microsoft.containerservice/ fleets |
 | [Kubernetes Namespace](svg/Microsoft_Azure_ContainerService/ManagedClusterNamespaces.svg) | Microsoft.ContainerService/ managedClusters/ Microsoft.KubernetesConfiguration/ namespaces |
 | [Kubernetes service](svg/Microsoft_Azure_ContainerService/ManagedClusters.svg) | Microsoft.ContainerService/ managedClusters |
 | [Kubernetes service extension](svg/Microsoft_Azure_ContainerService/KubernetesClusterExtensions.svg) | microsoft.kubernetesconfiguration/ extensions |
 | [Kubernetes service extension](svg/Microsoft_Azure_ContainerService/KubernetesClusterExtensionsChild.svg) | microsoft.containerservice/ managedclusters/ microsoft.kubernetesconfiguration/ extensions |
-| [Kubernetes Version (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/KubernetesVersionsResource.svg) | Microsoft.NetworkCloud/ kubernetesVersions |
+| [Kubernetes Version](svg/Microsoft_Azure_NetworkCloud/KubernetesVersionsResource.svg) | Microsoft.NetworkCloud/ kubernetesVersions |
 | [L2 Connection](svg/Microsoft_Azure_Orbital/L2Connections.svg) | Microsoft.Orbital/ l2Connections |
 | [Lab](svg/Microsoft_Azure_ManagedLab/Lab.svg) | Microsoft.LabServices/ labs |
 | [Lab](svg/Microsoft_Azure_ManagedLab/LegacyLab.svg) | Microsoft.LabServices/ labAccounts/ labs |
@@ -926,8 +930,8 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Neighbor Group](svg/Microsoft_Azure_NetworkCloud/NeighborGroupsResource.svg) | Microsoft.ManagedNetworkFabric/ NeighborGroups |
 | [NetApp account](svg/Microsoft_Azure_NetApp/NetAppAccount.svg) | Microsoft.NetApp/ netAppAccounts |
 | [Network Anchor](svg/Oracle_Databases_At_Azure/oracle_network_anchor.svg) | oracle.database/ networkanchors |
-| [Network Bootstrap Device (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices |
-| [Network Bootstrap Interface (Operator Nexus)](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapInterfacesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices/ networkBootstrapInterfaces |
+| [Network Bootstrap Device](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices |
+| [Network Bootstrap Interface](svg/Microsoft_Azure_NetworkCloud/NetworkBootstrapInterfacesResource.svg) | Microsoft.ManagedNetworkFabric/ networkBootstrapDevices/ networkBootstrapInterfaces |
 | [Network connection](svg/Microsoft_Azure_DevCenter/NetworkConnection.svg) | Microsoft.DevCenter/ networkconnections |
 | [Network Device](svg/Microsoft_Azure_NetworkCloud/ClusterNetworkDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ clusterNetworkDevices |
 | [Network Device](svg/Microsoft_Azure_NetworkCloud/FabricNetworkDevicesResource.svg) | Microsoft.ManagedNetworkFabric/ fabricNetworkDevices |
@@ -1034,7 +1038,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Private endpoint](svg/Microsoft_Azure_Network/PrivateEndpoint.svg) | Microsoft.Network/ privateEndpoints |
 | [Private Engage Center Connector](svg/Microsoft_ServicesHub_Extension/PrivateConnector.svg) | Private.ServicesHubDev/ connectors |
 | [Private Link](svg/Microsoft_Azure_Network/PrivateLinkCenter.svg) |  |
-| [Private Link for Microsoft Entra ID](svg/Microsoft_AAD_IAM/PrivateLinkForAzureAD.svg) | microsoft.aadiam/ privateLinkForAzureAD |
 | [Private link service](svg/Microsoft_Azure_Network/PrivateLinkService.svg) | Microsoft.Network/ privateLinkServices |
 | [Private Offer Management](svg/Microsoft_Azure_Marketplace/PrivateOffersCenter.svg) |  |
 | [Private Segmentation Manager](svg/Microsoft_Azure_ZeroTrustSegmentation/PrivateSegmentationManagers.svg) | Private.ZeroTrustSegmentation/ segmentationManagers |
@@ -1076,6 +1079,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Recommendations](svg/Microsoft_Azure_ComputeHub/AdvisorReliability.svg) | Microsoft.ComputeHub/ AdvisorReliability |
 | [Recommendations](svg/Microsoft_Azure_ComputeHub/AdvisorSecurity.svg) | Microsoft.ComputeHub/ AdvisorSecurity |
 | [Recovery Services vault](svg/Microsoft_Azure_RecoveryServices/RecoveryServicesResource.svg) | Microsoft.RecoveryServices/ vaults |
+| [Recurring Bulk Action (Preview)](svg/Microsoft_Azure_Maintenance/ScheduledAction.svg) | Microsoft.Compute/ scheduledActions |
 | [Recycle bin](svg/Microsoft_Azure_Resources/DeletedResources.svg) | Microsoft.Resources/ deletedResources |
 | [Redis Enterprise database](svg/AzureCacheExtension/RedisEnterpriseDatabaseAsset.svg) | Microsoft.Cache/ RedisEnterprise/ Databases |
 | [Registered ASN](svg/Microsoft_Azure_Peering/RegisteredAsn.svg) | Microsoft.Peering/ peerings/ registeredAsns |
@@ -1136,7 +1140,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Savings plan order](svg/Microsoft_Azure_Reservations/SavingsPlanOrderServiceAdminAsset.svg) | Microsoft.BillingBenefits/ savingsPlanOrders |
 | [Scaling plan](svg/Microsoft_Azure_WVD/ScalingPlan.svg) | Microsoft.DesktopVirtualization/ ScalingPlans |
 | [ScanX Management](svg/ScanX_Management/ScanXManagement.svg) |  |
-| [Scheduled Action (Preview)](svg/Microsoft_Azure_Maintenance/ScheduledAction.svg) | Microsoft.ComputeSchedule/ scheduledActions |
 | [Schema](svg/Microsoft_Azure_ConfigManager/SchemaMenu.svg) | Microsoft.Edge/ schemas/ versions |
 | [Schema](svg/Microsoft_Azure_ConfigManager/SchemaTemplateMenu.svg) | Microsoft.Edge/ schemas |
 | [Schema Group](svg/Microsoft_Azure_EventHub/SchemaGroupSelect.svg) | Microsoft.EventHub/ namespaces/ schemagroups |
@@ -1331,6 +1334,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [VMware virtual network](svg/Microsoft_Azure_ArcPrivateCloudUX/VCenterNetworks.svg) | Microsoft.connectedvmwarevsphere/ virtualnetworks |
 | [Volume](svg/Microsoft_Azure_NetApp/NfsVolume.svg) | Microsoft.NetApp/ netAppAccounts/ capacityPools/ Volumes |
 | [Volume](svg/Microsoft_Azure_NetworkCloud/ClusterVolumeResource.svg) | Microsoft.NetworkCloud/ clusterVolumes |
+| [Volume](svg/Microsoft_Azure_NetworkCloud/VirtualMachineVolumesResource.svg) | Microsoft.NetworkCloud/ virtualMachineVolumes |
 | [Volume](svg/Microsoft_Azure_NetworkCloud/VolumeResource.svg) | Microsoft.NetworkCloud/ volumes |
 | [VolumeGroup](svg/Microsoft_Azure_NetApp/NfsVolumeGroup.svg) | Microsoft.NetApp/ netAppAccounts/ volumeGroups |
 | [VPN Connectivity](svg/Microsoft_AAD_IAM/VpnConfigurationsBlade.svg) |  |
