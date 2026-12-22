@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.3.1 on 2026-12-21.
+Extracted from Azure Portal version 18.482.3.1 on 2026-12-22.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -818,6 +818,9 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Log search alert rule](svg/Microsoft_Azure_Monitoring_Alerts/LogSearchAlertRule.svg) | microsoft.insights/ scheduledqueryrules |
 | [Issue](svg/Microsoft_Azure_Monitoring_Alerts/Issue.svg) | microsoft.monitor/ accounts/ issues |
 | [Alerts](svg/Microsoft_Azure_Monitoring_Alerts/Alerts.svg) |  |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/ServiceHealthAlertRulesBrowse.svg) | microsoft.alertsmanagement/ servicehealthalertrulesbrowse |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/QuotaAlertRulesBrowse.svg) | microsoft.alertsmanagement/ quotaalertrulesbrowse |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/AlertRulesBrowse.svg) | microsoft.alertsmanagement/ alertrulesbrowse |
 | [Alert processing rule](svg/Microsoft_Azure_Monitoring_Alerts/AlertProcessingRule.svg) | microsoft.alertsmanagement/ actionrules |
 | [Activity log alert rule](svg/Microsoft_Azure_Monitoring_Alerts/ActivityLogAlertRule.svg) | microsoft.insights/ activitylogalerts |
 | [Action group](svg/Microsoft_Azure_Monitoring_Alerts/ActionGroup.svg) | microsoft.insights/ actiongroups |
@@ -951,6 +954,7 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [My Resource](svg/Microsoft_Azure_NetworkCopilotExtension/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
 | [Network Security Perimeter](svg/Microsoft_Azure_NetworkSecurityPerimeter/NetworkSecurityPerimeter.svg) | Microsoft.Network/ networkSecurityPerimeters |
 | [Profile](svg/Microsoft_Azure_NetworkSecurityPerimeter/Profile.svg) | Microsoft.Network/ networkSecurityPerimeters/ profiles |
+| [Network Security Portal](svg/Microsoft_Azure_NetworkSecurityPortal/NetworkSecurityPortal.svg) |  |
 | [Global Secure Access](svg/Microsoft_Azure_Network_Access/NetworkAccess.svg) |  |
 | [Adaptive Virtual Patching](svg/Microsoft_Azure_NeuroShield/AdaptiveVirtualPatching.svg) |  |
 | [Adaptive Shield](svg/Microsoft_Azure_NeuroShield/AdaptiveShield.svg) | Microsoft.NetworkSecurity/ neuroShields |
@@ -1325,7 +1329,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Instance pool](svg/SqlAzureExtension/InstancePool.svg) | Microsoft.Sql/ instancePools |
 | [SQL elastic pool](svg/SqlAzureExtension/ElasticPool.svg) | Microsoft.Sql/ servers/ elasticpools |
 | [Elastic Job agent](svg/SqlAzureExtension/JobAgent.svg) | Microsoft.Sql/ servers/ jobAgents |
-| [Database service](svg/SqlAzureExtension/SqlService.svg) |  |
 | [SQL database](svg/SqlAzureExtension/Database.svg) | Microsoft.Sql/ servers/ databases |
 | [Azure SQL resource](svg/SqlAzureExtension/AzureSQLAllResources.svg) | Microsoft.Sql/ azuresqlallresources |
 | [Azure SQL resource](svg/SqlAzureExtension/AzureSQL.svg) | Microsoft.Sql/ azuresql |
