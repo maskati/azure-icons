@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.3.1 on 2026-12-23.
+Extracted from Azure Portal version 18.482.3.1 on 2026-12-24.
 
 [View icons](https://maskati.github.io/azure-icons/)
 
@@ -954,7 +954,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [My Resource](svg/Microsoft_Azure_NetworkCopilotExtension/MyResource.svg) | Providers.Test/ statefulIbizaEngines |
 | [Network Security Perimeter](svg/Microsoft_Azure_NetworkSecurityPerimeter/NetworkSecurityPerimeter.svg) | Microsoft.Network/ networkSecurityPerimeters |
 | [Profile](svg/Microsoft_Azure_NetworkSecurityPerimeter/Profile.svg) | Microsoft.Network/ networkSecurityPerimeters/ profiles |
-| [Network Security Portal](svg/Microsoft_Azure_NetworkSecurityPortal/NetworkSecurityPortal.svg) |  |
 | [Global Secure Access](svg/Microsoft_Azure_Network_Access/NetworkAccess.svg) |  |
 | [Adaptive Virtual Patching](svg/Microsoft_Azure_NeuroShield/AdaptiveVirtualPatching.svg) |  |
 | [Adaptive Shield](svg/Microsoft_Azure_NeuroShield/AdaptiveShield.svg) | Microsoft.NetworkSecurity/ neuroShields |
