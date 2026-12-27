@@ -1,6 +1,6 @@
 # Azure Icons
 
-Extracted from Azure Portal version 18.482.3.1 on 2026-12-20.
+Extracted from Azure Portal version 18.482.3.1 on 2026-12-27.
 
 [View icons](https://wshamroukh.github.io/azure-icons/)
 
@@ -64,6 +64,9 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [AI Manager Namespace (Preview)](svg/Microsoft_Azure_KubernetesFleet/AIManagerNamespaces.svg) | Microsoft.ContainerService/ aiManagers/ namespaces |
 | [Alert](svg/Microsoft_Intune_Edu/Alerts.svg) |  |
 | [Alert processing rule](svg/Microsoft_Azure_Monitoring_Alerts/AlertProcessingRule.svg) | microsoft.alertsmanagement/ actionrules |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/AlertRulesBrowse.svg) | microsoft.alertsmanagement/ alertrulesbrowse |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/QuotaAlertRulesBrowse.svg) | microsoft.alertsmanagement/ quotaalertrulesbrowse |
+| [Alert rule](svg/Microsoft_Azure_Monitoring_Alerts/ServiceHealthAlertRulesBrowse.svg) | microsoft.alertsmanagement/ servicehealthalertrulesbrowse |
 | [Alerts](svg/Microsoft_Azure_Monitoring_Alerts/Alerts.svg) |  |
 | [All Devices](svg/Microsoft_AAD_IAM/DevicesList.svg) |  |
 | [All Resources](svg/Microsoft_Azure_CloudNativeTesting/AllResources.svg) | Microsoft.LoadTestService/ allservices |
@@ -472,7 +475,6 @@ Icons [used with permission from Microsoft](https://www.microsoft.com/en-us/lega
 | [Data Share Invitation](svg/Microsoft_Azure_DataShare/InvitationsBrowse.svg) |  |
 | [Database](svg/Oracle_Databases_At_Azure/oracle_container_database.svg) | Oracle.Database/ cloudVmClusters/ databases |
 | [Database for SAP solutions](svg/Microsoft_Azure_SAPManagement/SAP_DB_Server_instance.svg) | Microsoft.Workloads/ sapVirtualInstances/ databaseInstances |
-| [Database service](svg/SqlAzureExtension/SqlService.svg) |  |
 | [Database watcher](svg/Microsoft_Azure_DatabaseInsights/DatabaseWatcher.svg) | Microsoft.DatabaseWatcher/ watchers |
 | [Datadog](svg/Azure_Marketplace_Datadog/Datadog.svg) | Microsoft.Datadog/ monitors |
 | [DDoS custom policy](svg/Microsoft_Azure_Network/DdosCustomPolicy.svg) | Microsoft.Network/ ddosCustomPolicies |
