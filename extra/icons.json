@@ -1,0 +1,142 @@
+[
+  {
+    "resourceType": "Microsoft.Authorization/policyDefinitions",
+    "singularDisplayName": "Policy definition",
+    "pluralDisplayName": "Policy definitions",
+    "description": "Rule that Azure Policy evaluates on resources.",
+    "file": "Microsoft_Authorization_policyDefinitions.svg"
+  },
+  {
+    "resourceType": "Microsoft.EventGrid/eventSubscriptions",
+    "singularDisplayName": "Event Grid Subscription",
+    "pluralDisplayName": "Event Grid Subscriptions",
+    "description": "Routes events from a topic to an event handler.",
+    "file": "Microsoft_EventGrid_eventSubscriptions.svg"
+  },
+  {
+    "resourceType": "Microsoft.ImportExport/jobs",
+    "singularDisplayName": "Import/export job",
+    "pluralDisplayName": "Import/export jobs",
+    "description": "Moves data to or from Azure Storage by shipping disks.",
+    "file": "Microsoft_ImportExport_jobs.svg"
+  },
+  {
+    "resourceType": "Microsoft.Insights/alertRules",
+    "singularDisplayName": "Alert rule (classic)",
+    "pluralDisplayName": "Alert rules (classic)",
+    "description": "Classic metric alert rule.",
+    "file": "Microsoft_Insights_alertRules.svg"
+  },
+  {
+    "resourceType": "Microsoft.Insights/autoscaleSettings",
+    "singularDisplayName": "Autoscale setting",
+    "pluralDisplayName": "Autoscale settings",
+    "description": "Rules that scale a resource out and in.",
+    "file": "Microsoft_Insights_autoscaleSettings.svg"
+  },
+  {
+    "resourceType": "Microsoft.Logic/integrationServiceEnvironments",
+    "singularDisplayName": "Integration Service Environment",
+    "pluralDisplayName": "Integration Service Environments",
+    "description": "Isolated environment for Logic Apps.",
+    "file": "Microsoft_Logic_integrationServiceEnvironments.svg"
+  },
+  {
+    "resourceType": "Microsoft.Management/managementGroups",
+    "singularDisplayName": "Management group",
+    "pluralDisplayName": "Management groups",
+    "description": "Groups subscriptions for access and policy.",
+    "file": "Microsoft_Management_managementGroups.svg"
+  },
+  {
+    "resourceType": "Microsoft.Network/virtualNetworks/subnets",
+    "singularDisplayName": "Subnet",
+    "pluralDisplayName": "Subnets",
+    "description": "Address range inside a virtual network.",
+    "file": "Microsoft_Network_virtualNetworks_subnets.svg"
+  },
+  {
+    "resourceType": "Microsoft.Network/virtualRouters",
+    "singularDisplayName": "Virtual router",
+    "pluralDisplayName": "Virtual routers",
+    "description": "Router inside a virtual network.",
+    "file": "Microsoft_Network_virtualRouters.svg"
+  },
+  {
+    "resourceType": "Microsoft.Resources/resourceGroups",
+    "singularDisplayName": "Resource group",
+    "pluralDisplayName": "Resource groups",
+    "description": "Container for related Azure resources.",
+    "file": "Microsoft_Resources_resourceGroups.svg"
+  },
+  {
+    "resourceType": "Microsoft.Security/securityConnectors",
+    "singularDisplayName": "Defender for Cloud connector",
+    "pluralDisplayName": "Defender for Cloud connectors",
+    "description": "Connects other clouds and DevOps environments to Microsoft Defender for Cloud.",
+    "file": "Microsoft_Security_securityConnectors.svg"
+  },
+  {
+    "resourceType": "Microsoft.SecurityInsights/onboardingStates",
+    "singularDisplayName": "Microsoft Sentinel",
+    "pluralDisplayName": "Microsoft Sentinel",
+    "description": "Microsoft Sentinel enabled on a Log Analytics workspace.",
+    "file": "Microsoft_SecurityInsights_onboardingStates.svg"
+  },
+  {
+    "resourceType": "Microsoft.Storage/storageAccounts/blobServices",
+    "singularDisplayName": "Blob service",
+    "pluralDisplayName": "Blob services",
+    "description": "Blob service of a storage account.",
+    "file": "Microsoft_Storage_storageAccounts_blobServices.svg"
+  },
+  {
+    "resourceType": "Microsoft.Storage/storageAccounts/fileServices",
+    "singularDisplayName": "File service",
+    "pluralDisplayName": "File services",
+    "description": "Azure Files service of a storage account.",
+    "file": "Microsoft_Storage_storageAccounts_fileServices.svg"
+  },
+  {
+    "resourceType": "Microsoft.Storage/storageAccounts/queueServices",
+    "singularDisplayName": "Queue service",
+    "pluralDisplayName": "Queue services",
+    "description": "Queue service of a storage account.",
+    "file": "Microsoft_Storage_storageAccounts_queueServices.svg"
+  },
+  {
+    "resourceType": "Microsoft.Storage/storageAccounts/tableServices",
+    "singularDisplayName": "Table service",
+    "pluralDisplayName": "Table services",
+    "description": "Table service of a storage account.",
+    "file": "Microsoft_Storage_storageAccounts_tableServices.svg"
+  },
+  {
+    "resourceType": "Microsoft.Subscription/aliases",
+    "singularDisplayName": "Subscription",
+    "pluralDisplayName": "Subscriptions",
+    "description": "Azure subscription, created through its alias.",
+    "file": "Microsoft_Subscription_aliases.svg"
+  },
+  {
+    "resourceType": "Microsoft.TimeSeriesInsights/environments",
+    "singularDisplayName": "Time Series Insights environment",
+    "pluralDisplayName": "Time Series Insights environments",
+    "description": "Environment of Azure Time Series Insights.",
+    "file": "Microsoft_TimeSeriesInsights_environments.svg"
+  },
+  {
+    "resourceType": "Microsoft.Web/certificates",
+    "singularDisplayName": "App Service certificate",
+    "pluralDisplayName": "App Service certificates",
+    "description": "TLS certificate used by App Service apps.",
+    "file": "Microsoft_Web_certificates.svg"
+  },
+  {
+    "resourceType": "Microsoft.Web/domains",
+    "singularDisplayName": "App Service Domain",
+    "pluralDisplayName": "App Service Domains",
+    "description": "Domain bought and managed through App Service.",
+    "file": "Microsoft_Web_domains.svg"
+  }
+]
