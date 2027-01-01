@@ -118,6 +118,31 @@ jobs:
           }
           "Resolved $($icondata.count) icons" >> $env:GITHUB_STEP_SUMMARY
           $icondata|convertto-json -depth 100|out-file icon-data.json
+      # Resource types without an icon in the Azure Portal manifests, see extra/icons.json
+      - name: Checkout extra icons
+        uses: actions/checkout@v4
+        with:
+          path: repo
+          sparse-checkout: extra
+      - name: Add extra icons
+        shell: pwsh
+        run: |
+          $icondata=@(gc icon-data.json|convertfrom-json)
+          # The portal wins: an extra icon is only used while the portal has none for that type
+          $known=$icondata.resourceType|?{$_}
+          $extra=@(gc repo/extra/icons.json -raw|convertfrom-json|?{$_.resourceType -notin $known}|%{
+            [pscustomobject]@{
+              name="Extra/$([io.path]::getfilenamewithoutextension($_.file))"
+              svg=(gc "repo/extra/$($_.file)" -raw).trim()
+              singularDisplayName=$_.singularDisplayName
+              pluralDisplayName=$_.pluralDisplayName
+              resourceType=$_.resourceType
+              keywords=''
+              description=$_.description
+            }
+          })
+          "Added $($extra.count) extra icons" >> $env:GITHUB_STEP_SUMMARY
+          $icondata+$extra|convertto-json -depth 100|out-file icon-data.json
       - id: upload-data
         name: Upload icon data
         uses: actions/upload-artifact@v4
